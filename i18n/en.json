@@ -1,0 +1,11 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site,",
+  "\"` runs bin/console in it, `--update` updates its packages, `--dev` and `--prod` switch its",
+  "` sets up webship-js with the Symfony step pack; `--run` runs the suite.",
+  "`--production` runs it as a live app runs. `bash cmd-tools-symfony-console.sh",
+  "`--run \"",
+  "`bash cmd-symfony-project.sh",
+  "`bash cmd-tools-testing.sh",
+  "a back office, a profile, the language chooser), in a container like every other project: on DDEV by default, at https://"
+]
