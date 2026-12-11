@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site,": ".ddev.site،",
+  "\"` runs bin/console in it, `--update` updates its packages, `--dev` and `--prod` switch its": "\"` يشغّل bin/console فيه، و`--update` يحدّث حزمه، و`--dev` و`--prod` يبدّلان",
+  "` sets up webship-js with the Symfony step pack; `--run` runs the suite.": "` يجهّز webship-js مع حزمة خطوات Symfony؛ ويشغّل `--run` مجموعة الاختبارات.",
+  "`--production` runs it as a live app runs. `bash cmd-tools-symfony-console.sh": "`--production` يشغّله كما يعمل تطبيق حيّ. `bash cmd-tools-symfony-console.sh",
+  "`--run \"": "`--run \"",
+  "`bash cmd-symfony-project.sh": "`bash cmd-symfony-project.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "a back office, a profile, the language chooser), in a container like every other project: on DDEV by default, at https://": "لوحة إدارة، وملف شخصي، ومحدّد اللغة)، في حاوية كأي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "Symfony": "Symfony"
+}
