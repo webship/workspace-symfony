@@ -1,5 +1,9 @@
 # @webship.co/workspace-symfony
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-symfony) · [GitHub](https://github.com/webship/workspace-symfony) · [Issues](https://github.com/webship/workspace-symfony/issues) · [Releases](https://github.com/webship/workspace-symfony/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/symfony) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Symfony for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that
 makes a real Symfony app in a container, a new web app as the documentation makes one or the
 official demo application, a console tool for the apps it built, the default accounts, the
@@ -13,7 +17,7 @@ unchanged.
 
 It is made from the reference platform plugin, `@webship.co/workspace-wordpress`.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -22,6 +26,8 @@ bash core/scripts/plugins.sh --activate symfony --with-needs                    
 bash core/scripts/plugins.sh --install symfony                                       # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure symfony                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require symfony --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -75,6 +81,17 @@ Everything the builder runs for an app runs in the app's own container, through 
 
 The `workspacePlugin` block in `package.json` is the manifest the installer reads.
 
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Symfony (the build makes them with its own tools).
+
+| User | Role in Symfony | What they can do |
+| --- | --- | --- |
+| `administrator` | ROLE_ADMIN | Back office |
+| `user` | ROLE_USER | Comments, profile |
+
+Roles as Symfony documents them: https://symfony.com/doc/current/security.html#roles
+
 ## The commands
 
 Run them from a sites folder. `--help` is safe on both.
@@ -104,7 +121,6 @@ Node.js of the workspace (24), makes the app with Composer in the web container
 webapp`, without the Docker Compose files of the recipes: the container tool runs the app), and
 leaves the database and the mailer to the container tool (it writes them into `.env.local`): it
 writes none. A project of the same name is deleted first.
-
 
 ### Runtimes
 
